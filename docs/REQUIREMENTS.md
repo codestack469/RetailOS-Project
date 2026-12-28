@@ -16,9 +16,18 @@ The owner currently uses paper bills and has no reliable view of remaining stock
 - F08. The salesman has limited access. The owner must define permitted actions before implementation.
 - F09. Proposed for review. Record a physical count and an explained adjustment so differences can be reconciled.
 
-## Quality and scope
+## Nonfunctional requirements
 
-Proposed N01. Save within two seconds under a workload and device setup to be agreed. Measure elapsed time from submit to confirmed save.
+These targets are proposed for owner review. They have not been measured.
+
+- N01 Performance. Aim for 95 of 100 sales to confirm within two seconds of submission. Measure on the shop device with the expected number of products and active users. Agree those numbers before testing.
+- N02 Reliability. A failed save must leave no partial sale or stock movement. Simulate a failure during the save and check both records afterward.
+- N03 Stock consistency. When two sales compete for the last unit, only one may succeed. Run both requests together and check the final quantity and movement history.
+- N04 Usability. After a short demonstration, the owner should be able to record a sale and find its history without help. Observe one attempt and record any points of confusion.
+- N05 Recovery. Restore a backup into a separate database and compare product quantities and movement counts with the backup source. Agree how often to back up before shop use.
+- N06 Maintainability. Keep stock rules in one shared module. Check that a change to a stock rule can be verified with focused automated tests.
+
+## Scope
 
 Success means a week of real use produces a physical count matching recorded stock or a recorded explanation for each difference.
 
