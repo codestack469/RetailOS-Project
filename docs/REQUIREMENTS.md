@@ -1,0 +1,25 @@
+# Requirements
+
+## Problem
+
+The owner currently uses paper bills and has no reliable view of remaining stock. The owner reports difficulty spotting shortages. Unrecorded movements are a concern whose extent is unknown. Verify the frequency and impact through a week of counts and movement records.
+
+## Functional requirements
+
+- F01. The owner can create a product and its size and colour variants. A duplicate combination is rejected without creating a second variant.
+- F02. The owner can record opening stock once per variant and receive additional units. Positive whole quantities create dated movements. Invalid quantities create no movement.
+- F03. A sale records a variant and quantity and reduces available stock. Reject quantities above available stock without changing stock.
+- F04. An exchange records returned and replacement variants and quantities. Both movements must succeed together. Reject a replacement with insufficient stock.
+- F05. The owner can view dated movements for each variant, including the reason and related sale or exchange. Each recorded stock change must be explainable.
+- F06. The owner can set a minimum for each variant and view variants below their minimum. Reject negative minimums.
+- F07. The owner can view top and slow sellers for a selected period. Proposed measure is units sold minus returns, grouped by product. Agree how to treat products with zero sales.
+- F08. The salesman has limited access. The owner must define permitted actions before implementation.
+- F09. Proposed for review. Record a physical count and an explained adjustment so differences can be reconciled.
+
+## Quality and scope
+
+Proposed N01. Save within two seconds under a workload and device setup to be agreed. Measure elapsed time from submit to confirmed save.
+
+Success means a week of real use produces a physical count matching recorded stock or a recorded explanation for each difference.
+
+Deferred are suppliers, customer profiles, employee management, GST billing, barcodes, multiple shops and forecasting.
