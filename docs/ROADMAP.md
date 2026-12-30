@@ -3,13 +3,13 @@
 ## Foundation
 - [ ] Owner reviews problem, requirements and scope.
 - [ ] Owner reviews technology comparisons and data design.
-- [ ] Review the ten Markdown files and commit the plan locally.
+- [x] Draft and commit the ten Markdown files. Owner review remains open.
 
 ## First release
 1. Implement product variants and opening and incoming stock.
 2. Implement sales and exchanges with movement history.
 3. Add minimums and period reports.
-4. Implement agreed access for the salesman.
+4. Implement the agreed actions for the salesman before shop use.
 5. Add count reconciliation if the owner accepts F09.
 6. Run a week of shop use and reconcile physical counts.
 

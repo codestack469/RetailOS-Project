@@ -13,8 +13,20 @@ The owner currently uses paper bills and has no reliable view of remaining stock
 - F05. The owner can view dated movements for each variant, including the reason and related sale or exchange. Each recorded stock change must be explainable.
 - F06. The owner can set a minimum for each variant and view variants below their minimum. Reject negative minimums.
 - F07. The owner can view top and slow sellers for a selected period. Proposed measure is units sold minus returns, grouped by product. Agree how to treat products with zero sales.
-- F08. The salesman has limited access. The owner must define permitted actions before implementation.
-- F09. Proposed for review. Record a physical count and an explained adjustment so differences can be reconciled.
+- F08. Proposed role split. The salesman records sales and views stock. The owner manages products, receipts, minimums and adjustments. Confirm exchange permissions with the owner before implementation.
+- F09. Proposed for review. Record a physical count, compare it with the recorded quantity and save an adjustment with a reason. Reject a missing reason without changing stock.
+
+## Acceptance examples
+
+- F01: Creating the same product, size and colour combination twice leaves one variant.
+- F02: Receiving three units adds three to the balance and creates one movement. A negative receipt creates none.
+- F03: Selling two from five leaves three. Selling six from five leaves five and creates no sale.
+- F04: Returning one size and issuing another records both movements. If the replacement is unavailable, neither is saved.
+- F05: A history entry identifies the variant, quantity, time and reason. Corrections add a new entry.
+- F06: A variant with two units and a minimum of three appears in the low stock list. At three units it does not.
+- F07: A period report counts sales and returns within the chosen dates. Define the shop time zone and whether unsold products appear before implementation.
+- F08: Confirm the role list with the owner and record examples of allowed and unavailable actions.
+- F09: A count of seven against nine records a difference of minus two once the owner supplies a reason.
 
 ## Nonfunctional requirements
 

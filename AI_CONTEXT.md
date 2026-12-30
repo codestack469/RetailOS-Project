@@ -6,4 +6,4 @@ Read [requirements](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md),
 
 React with Vite, TypeScript, Node with Express, PostgreSQL and Prisma are proposals pending owner review. The save time target is also proposed.
 
-Current task is reviewing these drafts. Ask before adding dependencies or changing the stack. Exclude suppliers, customer profiles, employee management, GST billing, barcodes, multiple shops and forecasting.
+Current task is owner review of the drafts, especially roles, count adjustments and the proposed stack. Ask before adding dependencies or changing the stack. Exclude suppliers, customer profiles, employee management, GST billing, barcodes, multiple shops and forecasting.
