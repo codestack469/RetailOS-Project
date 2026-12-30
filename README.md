@@ -1,14 +1,15 @@
 # RetailOS
 
-RetailOS is a small inventory manager for a clothing shop. Paper bills make it hard for the owner to know how much stock remains. The owner is concerned that some movements may go unrecorded. The frequency and size of any difference are unknown.
+RetailOS is a clothing shop inventory manager. It helps the owner see available stock and keep a history of changes.
 
 ## First release
 
-Track jeans by size and colour, record opening stock, receipts, sales and exchanges, view movement history, see low stock against owner set minimums and compare sellers over a chosen period.
+- Track jeans by size and colour.
+- Record opening stock, incoming stock, sales and exchanges.
+- View stock history and low stock items.
+- Compare top and slow sellers for a selected period.
 
-The owner and a salesman are the proposed users. The salesman’s allowed actions still need agreement.
-
-## Start here
+## Project documents
 
 - [Requirements](docs/REQUIREMENTS.md) and [roadmap](docs/ROADMAP.md)
 - [Architecture](docs/ARCHITECTURE.md) and [technology comparison](docs/TECH_STACK.md)
@@ -17,4 +18,4 @@ The owner and a salesman are the proposed users. The salesman’s allowed action
 
 ## Status
 
-Planning drafts only. No application, database or tests exist in this folder yet. Review the drafts with the owner before implementation.
+Planning documents are drafted. The application and database are planned. The proposed stack and remaining scope decisions await owner review.

@@ -8,10 +8,10 @@
 - Next action: owner reviews requirements and proposed decisions.
 - Related decisions: D01, D02, D03.
 
-## 2026-12-26 — Interview preparation draft
+## 2026-12-26 — Project design update
 
 - Completed: expanded requirements, data model, worked journey, technology comparisons and verification plan.
-- Evidence: current document changes and earlier commits d65c486 and 9368101.
+- Evidence: expanded planning documents in commit 1985a3b.
 - Still untested: application behaviour, performance, recovery and technology experiments.
 - Blocker: owner decisions on stack, role actions, count adjustments and workload.
 - Next action: owner reviews the drafts and records accepted decisions.
