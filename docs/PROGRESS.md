@@ -21,5 +21,12 @@
 - Completed: recorded the owner's choice of Next.js, JavaScript for the backend and MongoDB.
 - Evidence: updated technology comparison, architecture and decision log.
 - Still untested: database transactions, stock consistency and performance.
-- Next action: review the API framework and MongoDB client before adding dependencies.
+- Next action: review the MongoDB client before adding dependencies.
 - Related decisions: D02.
+
+## 2026-12-26 — Backend choice
+
+- Completed: recorded the owner's choice of a separate Express backend using JavaScript.
+- Evidence: updated architecture, technology comparison and D02.
+- Still open: MongoDB client and dependency approval.
+- Next action: compare the MongoDB driver and Mongoose.

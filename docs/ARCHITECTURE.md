@@ -2,7 +2,7 @@
 
 ## Proposed responsibilities
 
-The Next.js frontend displays stock, collects inputs and shows results. A JavaScript backend applies stock rules and coordinates writes to MongoDB. Express remains a proposed API framework. The database stores the recorded balance and history.
+The Next.js frontend displays stock, collects inputs and shows results. A JavaScript backend applies stock rules and coordinates writes to MongoDB. A separate Express API handles requests from the Next.js frontend. The database stores the recorded balance and history.
 
 ## Proposed sale journey
 

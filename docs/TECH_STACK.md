@@ -1,6 +1,6 @@
 # Technology comparison
 
-The owner chose Next.js for the frontend, MongoDB for storage and JavaScript for the backend. No dependencies have been installed yet.
+The owner chose Next.js for the frontend, a separate Express backend using JavaScript and MongoDB for storage. No dependencies have been installed yet.
 
 ## Frontend
 
@@ -10,7 +10,7 @@ Source [Next.js App Router](https://nextjs.org/docs/app).
 
 ## Backend
 
-Use JavaScript on Node.js. Express remains a proposed way to organize the API. Next.js route handlers are another option if the owner prefers one application to deploy. A separate Express API would make the boundary explicit but adds deployment work.
+The owner chose a separate Express API using JavaScript on Node.js. Next.js calls the API to record sales and read stock. This keeps backend responsibilities in their own application and requires deploying both applications. Next.js route handlers were considered as an alternative.
 
 Source [Express routing](https://expressjs.com/en/guide/routing/).
 

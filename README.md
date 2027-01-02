@@ -18,4 +18,4 @@ RetailOS is a clothing shop inventory manager. It helps the owner see available 
 
 ## Status
 
-Planning documents are drafted. The application and database are planned. The selected technologies are Next.js, JavaScript and MongoDB. The API framework and database client remain open.
+Planning documents are drafted. The application and database are planned. The selected technologies are Next.js, JavaScript and MongoDB. The backend will use a separate Express API. The database client remains open.
