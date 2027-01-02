@@ -15,3 +15,11 @@
 - Still untested: application behaviour, performance, recovery and technology experiments.
 - Blocker: owner decisions on stack, role actions, count adjustments and workload.
 - Next action: owner reviews the drafts and records accepted decisions.
+
+## 2026-12-26 — Technology choices updated
+
+- Completed: recorded the owner's choice of Next.js, JavaScript for the backend and MongoDB.
+- Evidence: updated technology comparison, architecture and decision log.
+- Still untested: database transactions, stock consistency and performance.
+- Next action: review the API framework and MongoDB client before adding dependencies.
+- Related decisions: D02.

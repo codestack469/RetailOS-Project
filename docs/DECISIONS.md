@@ -12,13 +12,13 @@
 
 ## D02 — Application stack
 - Date: 2026-12-26
-- Status: proposed
+- Status: accepted for frontend, backend language and storage; API framework and database client remain proposed.
 - Owner: shop owner
 - Alternatives: see [technology comparison](TECH_STACK.md).
-- Choice: React with Vite, TypeScript, Node with Express, PostgreSQL and Prisma.
+- Choice: Next.js frontend, JavaScript backend and MongoDB storage. Express remains a proposed backend framework.
 - Rationale: see the comparisons and assumptions in TECH_STACK.md.
-- Consequence: more setup and tools to learn.
-- Revisit when: the owner reviews the comparison and deployment needs.
+- Consequence: the team must plan MongoDB transactions and decide how to deploy the API.
+- Revisit when: deployment needs or stock transaction experiments reveal a limitation.
 
 ## D03 — Save target
 - Date: 2026-12-26
