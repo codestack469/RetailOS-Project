@@ -24,7 +24,7 @@ Sources [MongoDB transactions](https://www.mongodb.com/docs/manual/core/transact
 
 ## Database client
 
-The official MongoDB Node.js driver is a candidate. Mongoose is another option for defining application schemas. The owner has not chosen a client. Compare validation, transaction support and maintenance before adding a dependency.
+The owner chose the official MongoDB Node.js driver. It provides direct access to collections, queries and transactions from JavaScript. Mongoose was considered for its application schemas and model methods. With the driver, define and validate the application data rules explicitly. Verify transaction behaviour after dependency approval.
 
 ## Decision evidence
 

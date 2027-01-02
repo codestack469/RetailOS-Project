@@ -28,5 +28,12 @@
 
 - Completed: recorded the owner's choice of a separate Express backend using JavaScript.
 - Evidence: updated architecture, technology comparison and D02.
-- Still open: MongoDB client and dependency approval.
-- Next action: compare the MongoDB driver and Mongoose.
+- At this stage the MongoDB client was open.
+- Next action at this stage: compare the MongoDB driver and Mongoose.
+
+## 2026-12-26 — MongoDB driver choice
+
+- Completed: recorded the owner's choice of the official MongoDB Node.js driver.
+- Evidence: updated D02 and the technology comparison.
+- Still untested: database transactions and stock consistency.
+- Next action: review dependencies before starting implementation.
